@@ -15,7 +15,7 @@ static const int vertpad            = 10;       /* vertical padding of bar */
 static const int sidepad            = 10;       /* horizontal padding of bar */
 static const char *fonts[]          = { "Iosevka Curly:width=150:size=10", "NotoColorEmoji:pixelsize=10:antialias=true:autohint=true" };
 static const char dmenufont[]       = "Iosevka Curly:width=150:size=10";
-static unsigned int baralpha        = 0x80;  // 0.5
+static unsigned int baralpha        = 0xb2;     // 70%
 static unsigned int borderalpha     = OPAQUE;
 static const char col_gray1[]       = "#404040";
 static const char col_gray2[]       = "#101010";
