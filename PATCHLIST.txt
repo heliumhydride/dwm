@@ -3,3 +3,4 @@ azerty
 systray
 fullgaps
 alpha
+barpadding
