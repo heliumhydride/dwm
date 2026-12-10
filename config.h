@@ -13,6 +13,8 @@ static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 0;        /* 0 means bottom bar */
 static const char *fonts[]          = { "Iosevka Curly:width=150:size=10", "NotoColorEmoji:pixelsize=10:antialias=true:autohint=true" };
 static const char dmenufont[]       = "Iosevka Curly:width=150:size=10";
+static unsigned int baralpha        = 0x80;  // 0.5
+static unsigned int borderalpha     = OPAQUE;
 static const char col_gray1[]       = "#404040";
 static const char col_gray2[]       = "#101010";
 static const char col_gray3[]       = "#dddddd";

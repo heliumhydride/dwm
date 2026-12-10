@@ -2,3 +2,4 @@
 azerty
 systray
 fullgaps
+alpha
